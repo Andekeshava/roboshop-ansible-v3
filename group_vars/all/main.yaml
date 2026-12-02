@@ -21,8 +21,8 @@
 mysql_root_password: RoboShop@1
 rabbitmq_user: roboshop
 rabbitmq_password: roboshop123
-Shipping_db_user: shipping
-Shipping_db_password: RoboShop@1
+shipping_db_user: shipping
+shipping_db_password: RoboShop@1
 
 
 domain: jkrdigital.store
