@@ -28,10 +28,10 @@ shipping_db_password: RoboShop@1
 domain: jkrdigital.store
 mongodb_host: mongodb-{{ env }}.jkrdigital.store
 redis_host: redis-{{ env }}.jkrdigital.store
-catalogue_host: catalogue-{{ env }}.jkrdigital.store
-user_host: user-{{ env }}.jkrdigital.store
-cart_host: cart-{{ env }}.jkrdigital.store
-shipping_host: shipping-{{ env }}.jkrdigital.store
 mysql_host: mysql-{{ env }}.jkrdigital.store
-payment_host: payment-{{ env }}.jkrdigital.store
 rabbitmq_host: rabbitmq-{{ env }}.jkrdigital.store
+catalogue_host: catalogue.backend-alb-{{ env }}.jkrdigital.store
+user_host: user.backend-alb-{{ env }}.jkrdigital.store
+cart_host: cart.backend-alb-{{ env }}.jkrdigital.store
+shipping_host: shipping.backend-alb-{{ env }}.jkrdigital.store
+payment_host: payment.backend-alb-{{ env }}.jkrdigital.store
